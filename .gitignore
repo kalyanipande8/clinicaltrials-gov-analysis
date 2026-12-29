@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+# raw API download (~88 MB); regenerate with scripts/fetch_data.py
+data/studies.jsonl.gz
+data/*.partial

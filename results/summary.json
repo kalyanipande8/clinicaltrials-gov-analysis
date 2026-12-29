@@ -1,0 +1,56 @@
+{
+  "n_trials": 45000,
+  "n_terminated": 5068,
+  "termination_rate": 0.11262222222222222,
+  "start_year_range": [
+    2008,
+    2018
+  ],
+  "split_year": 2015,
+  "n_train": 25807,
+  "n_test": 19193,
+  "models": [
+    {
+      "feature_set": "design (leakage-free)",
+      "n": 19193,
+      "event_rate": 0.11056114208305111,
+      "auroc": 0.7065760199501656,
+      "auroc_lo": 0.6950036789513917,
+      "auroc_hi": 0.7181612396289753,
+      "average_precision": 0.21674260393034536,
+      "ap_lo": 0.20401643767468705,
+      "ap_hi": 0.23154492472134472,
+      "ap_lift_over_base": 1.9603868035980767,
+      "brier": 0.09327155934701661
+    },
+    {
+      "feature_set": "design + post-hoc fields",
+      "n": 19193,
+      "event_rate": 0.11056114208305111,
+      "auroc": 0.8329868888769757,
+      "auroc_lo": 0.8236079429303534,
+      "auroc_hi": 0.8424894068016849,
+      "average_precision": 0.48607133259727175,
+      "ap_lo": 0.4628050490977163,
+      "ap_hi": 0.5061009280193387,
+      "ap_lift_over_base": 4.396402962553929,
+      "brier": 0.07492816056768808
+    }
+  ],
+  "leakage_evidence": [
+    {
+      "overall_status": "COMPLETED",
+      "n": 39932,
+      "pct_enrollment_type_actual": 0.971426424922368,
+      "median_enrollment": 60.0,
+      "median_realised_duration_days": 638.0
+    },
+    {
+      "overall_status": "TERMINATED",
+      "n": 5068,
+      "pct_enrollment_type_actual": 0.9711917916337806,
+      "median_enrollment": 19.0,
+      "median_realised_duration_days": 801.5
+    }
+  ]
+}
